@@ -1,15 +1,15 @@
 # ii4soft.com — ii4soft / RivalRace 홈페이지
 
-정적 HTML/CSS 사이트입니다. 빌드 도구·JavaScript·외부 글꼴·쿠키·방문자 분석이 없습니다(방문자 추적 요소를 넣지 않았습니다).
+정적 HTML/CSS 사이트입니다(영어 단일). 빌드 도구·JavaScript·외부 글꼴·쿠키·방문자 분석이 없습니다(방문자 추적 요소를 넣지 않았습니다).
 
 ## 구성
 
 | 경로 | 내용 |
 |---|---|
-| `/` · `/en/` | ii4soft 회사 홈(로고, 게임 목록, 문의) |
-| `/rivalrace/` · `/en/rivalrace/` | RivalRace 소개(조작, 특징, 안심 안내) |
-| `/rivalrace/privacy/` · `/en/rivalrace/privacy/` | RivalRace 개인정보처리방침 (Play Console에 넣을 URL) |
-| `/support/` · `/en/support/` | 자주 묻는 질문과 문의처 |
+| `/` | ii4soft 회사 홈(로고, 게임 목록, 문의) |
+| `/rivalrace/` | RivalRace 소개(조작, 특징, 안심 안내) |
+| `/rivalrace/privacy/` | RivalRace 개인정보처리방침 (Play Console에 넣을 URL) |
+| `/support/` | 자주 묻는 질문과 문의처 |
 | `/404.html` | 없는 주소 |
 | `assets/css/style.css` | 모든 페이지 공통 스타일 |
 | `assets/img/` | 게임 아이콘(원본: game_race `Art/Icon/icon.png`), 공유 이미지, ii4soft 로고(원본: `logo/`) |
