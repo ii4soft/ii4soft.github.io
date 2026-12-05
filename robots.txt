@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ii4soft.com/sitemap.xml
