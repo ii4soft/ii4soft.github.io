@@ -1,12 +1,13 @@
 # ii4soft.com — ii4soft / RivalRace 홈페이지
 
-정적 HTML/CSS 사이트입니다. 빌드 도구·JavaScript·외부 글꼴·쿠키·방문자 분석이 없습니다(어린이 대상 게임의 홈페이지라 추적 요소를 넣지 않았습니다).
+정적 HTML/CSS 사이트입니다. 빌드 도구·JavaScript·외부 글꼴·쿠키·방문자 분석이 없습니다(방문자 추적 요소를 넣지 않았습니다).
 
 ## 구성
 
 | 경로 | 내용 |
 |---|---|
-| `/` · `/en/` | 홈: RivalRace 소개(조작, 특징, 보호자 안내)와 ii4soft 스튜디오 소개 |
+| `/` · `/en/` | ii4soft 회사 홈(로고, 게임 목록, 문의) |
+| `/rivalrace/` · `/en/rivalrace/` | RivalRace 소개(조작, 특징, 안심 안내) |
 | `/rivalrace/privacy/` · `/en/rivalrace/privacy/` | RivalRace 개인정보처리방침 (Play Console에 넣을 URL) |
 | `/support/` · `/en/support/` | 자주 묻는 질문과 문의처 |
 | `/404.html` | 없는 주소 |
@@ -15,7 +16,7 @@
 | `CNAME` | GitHub Pages 사용자 도메인 `ii4soft.com` |
 | `logo/` | 소유자가 만든 원본 로고. 사이트는 `assets/img/ii4soft-logo-*.png`(잘라서 줄인 사본)을 씀 |
 
-내용의 근거: game_race 저장소의 `docs/DECISIONS.md`(U-34 대상 연령, U-49 광고·광고 없애기, U-51 AdMob·결제, U-56·U-60 광고 SDK 진단 전송), `docs/RELEASE_CHECKLIST.md`, `AGENTS.md` 14~16장. 2026-12-05 기준.
+내용의 근거: game_race 저장소의 `docs/DECISIONS.md`(U-49 광고·광고 없애기, U-51 AdMob·결제, U-56·U-60 광고 SDK 진단 전송), `docs/RELEASE_CHECKLIST.md`, `AGENTS.md` 14~16장. 2026-12-05 기준.
 
 ## GitHub Pages 배포 (계정 ii4soft)
 
