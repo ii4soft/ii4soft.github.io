@@ -13,6 +13,7 @@
 | `/404.html` | 없는 주소 |
 | `assets/css/style.css` | 모든 페이지 공통 스타일 |
 | `assets/img/` | 게임 아이콘(원본: game_race `Art/Icon/icon.png`), 공유 이미지, ii4soft 로고(원본: `logo/`) |
+| `app-ads.txt` | AdMob 게시자 인증(ii4soft 모든 게임 공통) |
 | `CNAME` | GitHub Pages 사용자 도메인 `ii4soft.com` |
 | `logo/` | 소유자가 만든 원본 로고. 사이트는 `assets/img/ii4soft-logo-*.png`(잘라서 줄인 사본)을 씀 |
 
@@ -45,7 +46,7 @@
 - [ ] **Android 백업(allowBackup)**: 게임 프로젝트에 `allowBackup` 설정이 없어 Android 기본값(켜짐)일 가능성이 큽니다. 방침에는 “기기 백업을 켜면 Google 계정 백업에 포함될 수 있음”이라고 적었습니다. 끄기로 하면 그 문장을 지우세요.
 - [ ] **권한 목록**: 방침은 “위치·카메라·마이크·연락처·사진/파일 권한 없음”이라고 적었습니다. 출시 AAB의 병합 매니페스트로 확인하세요.
 - [ ] **시행일**: 방침의 시행일(2026-12-05)을 실제 게시일로 맞추고, 내용이 바뀌면 날짜와 `sitemap.xml`의 `lastmod`를 갱신하세요.
-- [ ] **app-ads.txt**: AdMob 계정이 생기면 사이트 루트에 `app-ads.txt`를 만들고, Play Console의 개발자 웹사이트를 `https://ii4soft.com`으로 등록하세요. 내용은 AdMob이 알려 주는 한 줄입니다:
-  `google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0`
+- [x] **app-ads.txt**: 사이트 루트에 있습니다. ii4soft의 모든 게임이 같은 AdMob 게시자 계정을 쓰므로 이 파일 하나로 관리합니다. 각 게임의 Play Console 개발자 웹사이트는 `https://ii4soft.com`으로 등록하세요. 내용:
+  `google.com, pub-8714773310988536, DIRECT, f08c47fec0942fa0`
 - [ ] **출시 후**: 홈의 “Google Play 출시 준비 중” 표시를 Play 스토어 링크 버튼으로 바꾸고, 출시 빌드에서 찍은 실제 플레이 스크린샷을 넣으세요. 지금 저장소의 스크린샷은 “Development Build” 표시가 있고 이미 없앤 기능(“먼저 복귀!”, U-65)이 보여서 넣지 않았습니다.
 - [ ] 게임 이름·로고 상표 검색(RELEASE_CHECKLIST)은 아직입니다.
