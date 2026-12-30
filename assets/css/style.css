@@ -249,3 +249,23 @@ details > *:not(summary) { color: #d6dbe3; }
   .game-card { flex-direction: column; align-items: flex-start; }
   .game-go { display: none; }
 }
+
+/* ---------- 코스 그림·라이벌 ---------- */
+.courses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; list-style: none; padding: 0; margin: 0; }
+.courses figure { margin: 0; background: var(--asphalt-3); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.courses img { display: block; width: 100%; height: auto; }
+.courses figcaption { padding: 12px 16px 14px; line-height: 1.4; }
+.courses figcaption strong { display: block; }
+.courses figcaption span { color: var(--muted); font-size: 15px; }
+.credit { color: var(--muted); font-size: 13px; line-height: 1.6; margin: 22px 0 0; }
+.rivals { display: grid; grid-template-columns: repeat(8, 1fr); gap: 14px; list-style: none; padding: 0; margin: 0; text-align: center; }
+.rivals img { display: block; width: 100%; height: auto; border-radius: var(--radius); background: var(--asphalt-3); border: 1px solid var(--line); }
+.rivals span { display: block; margin-top: 6px; color: var(--muted); font-size: 15px; line-height: 1.3; }
+@media (max-width: 860px) {
+  .courses { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .rivals { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 520px) {
+  .courses figcaption { padding: 9px 11px 11px; font-size: 15px; }
+  .courses figcaption span { font-size: 13px; }
+}
