@@ -18,7 +18,7 @@
 | `CNAME` | GitHub Pages 사용자 도메인 `ii4soft.com` |
 | `logo/` | 소유자가 만든 원본 로고. 사이트는 `assets/img/ii4soft-logo-*.png`(잘라서 줄인 사본)을 씀 |
 
-내용의 근거: 게임 저장소(`C:\codeagent\claude\RivalRace`)의 `docs/DECISIONS.md`, `docs/RELEASE_CHECKLIST.md`, `docs/maps/REPORT.md`와 게임 데이터(`Resources/Content`)·코드. 2026-12-30 기준. 코스·경기·라이벌·자동차 수, 광고 규칙, 저장 방식이 바뀌면 사이트와 방침도 고치세요.
+내용의 근거: 게임 저장소(`C:\codeagent\claude\RivalRace`)의 `docs/DECISIONS.md`, `docs/RELEASE_CHECKLIST.md`, `docs/maps/REPORT.md`와 게임 데이터(`Resources/Content`)·코드. 2027-01-01 기준. 코스·경기·라이벌·자동차 수, 광고 규칙, 저장 방식이 바뀌면 사이트와 방침도 고치세요.
 
 ## GitHub Pages 배포 (계정 ii4soft)
 
@@ -47,7 +47,7 @@
 - [x] **Android 백업(allowBackup)**: 게임에서 껐고(2026-12-28) 방침도 맞췄습니다.
 - [ ] **구매 검증 서버**: 지금은 `Content/store.json`의 `verifyUrl`이 비어 있어 방침에 “다른 서버로 보내지 않음”이라고 적었습니다. 서버를 켜기 전에 방침 1·4장(요약 포함)과 데이터 보안 신고를 고치세요.
 - [ ] **권한 목록**: 방침은 “위치·카메라·마이크·연락처·사진/파일 권한 없음”이라고 적었습니다. 출시 AAB의 병합 매니페스트로 확인하세요.
-- [ ] **시행일**: 방침의 시행일(2026-12-31)을 실제 게시일로 맞추고, 내용이 바뀌면 날짜와 `sitemap.xml`의 `lastmod`를 갱신하세요.
+- [ ] **시행일**: 방침의 시행일(2027-01-02)을 실제 게시일로 맞추고, 내용이 바뀌면 날짜와 `sitemap.xml`의 `lastmod`를 갱신하세요.
 - [x] **app-ads.txt**: 사이트 루트에 있습니다. ii4soft의 모든 게임이 같은 AdMob 게시자 계정을 쓰므로 이 파일 하나로 관리합니다. 각 게임의 Play Console 개발자 웹사이트는 `https://ii4soft.com`으로 등록하세요. 내용:
   `google.com, pub-8714773310988536, DIRECT, f08c47fec0942fa0`
 - [ ] **출시 후**: 홈의 “Google Play 출시 준비 중” 표시를 Play 스토어 링크(`https://play.google.com/store/apps/details?id=com.ii4soft.rivalrace`) 버튼으로 바꾸고, 출시 빌드에서 찍은 실제 플레이 스크린샷을 넣으세요. 스토어용 스크린샷(2026-12-27)은 옛 맵이라 넣지 않았습니다.
